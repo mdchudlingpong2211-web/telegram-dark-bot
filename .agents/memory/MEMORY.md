@@ -1,0 +1,1 @@
+- [Standalone bot deployment without external accounts](standalone-bot-deploy.md) — non-artifact scripts (e.g. telegram-bot/) can use Replit's own Reserved VM deployment via root .replit, no GitHub/Cloudflare/Render needed.

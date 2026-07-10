@@ -2,7 +2,9 @@ modules = ["nodejs-24", "python-3.11"]
 
 [deployment]
 router = "application"
-deploymentTarget = "autoscale"
+deploymentTarget = "vm"
+build = ["sh", "-c", "cd telegram-bot && pip install -r requirements.txt"]
+run = ["sh", "-c", "cd telegram-bot && python main.py"]
 
 [deployment.postBuild]
 args = ["pnpm", "store", "prune"]
