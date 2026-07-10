@@ -10,8 +10,6 @@ compatibility_date = "2024-12-05"
 class_name = "BotContainer"
 image = "../Dockerfile"
 max_instances = 1
-# Keep the container warm for a long time between pings.
-sleep_after = "10m"
 
 [[durable_objects.bindings]]
 name = "BOT_CONTAINER"
