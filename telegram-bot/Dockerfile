@@ -1,9 +1,10 @@
 # Minimal, production-ready image for the Dark Tunnel decryptor bot.
 FROM python:3.12-slim
 
-# System deps for `cryptography` (build against OpenSSL) kept minimal.
+# System deps for `cryptography` (build against OpenSSL) and `tgcrypto`
+# (a native C extension that needs standard libc headers to compile).
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends gcc libffi-dev \
+    && apt-get install -y --no-install-recommends gcc libffi-dev libc6-dev \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
